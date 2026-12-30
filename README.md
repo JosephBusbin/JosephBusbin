@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello there!
 
 <!--
 **JosephBusbin/JosephBusbin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -6,7 +6,7 @@
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
+
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
@@ -15,7 +15,11 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ## About Me:
-I'm Joseph, a curious explorer of math, science, technology, and their applications<br> 🍎 I’m currently a student at William & Mary<br>🧭 Major in Computational and Applied Mathematics and Statistics <br>🌳 I’m currently learning evolutionary genetics, network theory, and the applied mathematics behind scientific computing <br>⚡Fun fact: like to write my dates in year:month:day format<br>
+I'm Joseph, a curious explorer of math, science, technology, and their applications<br>
+- 🍎 I’m currently a student at William & Mary<br>
+- 🧭 Major in Computational and Applied Mathematics and Statistics
+- 🌱 I’m currently learning evolutionary genetics, network theory, and the applied mathematics behind scientific computing
+- ⚡Fun fact: like to write my dates in year:month:day format<br>
 
 
 ### 🌐 Socials:
