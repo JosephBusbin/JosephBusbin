@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 I'm Joseph, a curious explorer of math, science, technology, and their applications<br>
 - 🍎 I’m currently a student at William & Mary<br>
 - 🧭 Major in Computational and Applied Mathematics and Statistics
-- 🌱 I’m currently learning evolutionary genetics, network theory, and the applied mathematics behind scientific computing
+- 🌱 I’m currently learning evolutionary genetics, network theory, and numerical analysis
 - ⚡Fun fact: like to write my dates in year:month:day format<br>
 
 
